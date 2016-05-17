@@ -1,2 +1,6 @@
 ## Welcome to the PopWorld wiki!
 PopWorld is a web application for both Desktop and Mobile that allows you to create immersive photosphere presentations that are both easy to create and share.  
+
+### [Support and Modes](https://github.com/RutgersMakerspace/PopWorld/wiki/Support-and-Modes)
+### [Creating](https://github.com/RutgersMakerspace/PopWorld/wiki/Creating)
+### [Controls](https://github.com/RutgersMakerspace/PopWorld/wiki/Controls)
