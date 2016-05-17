@@ -1,0 +1,3 @@
+## Creating
+
+A user can create world spheres by simply submitting photosphere images or the six images of a projected photosphere onto a cube. A user can create a [finite state machine](https://en.wikipedia.org/wiki/Finite-state_machine), a.k.a fsm, where each state is a sphere world and simply selecting a state sends the user to that state. We must ensure that users know to create fsm that do not lock a user to one state or make it so states are doubly linked.
