@@ -1,5 +1,5 @@
 # Spheres
-Photospheres are simply 360 degree images that a user can view by looking around. 
+WorldSpheres, or Photospheres, are simply 360 degree images that a user can view by looking around. 
 The current application of these photospheres is through skyboxes with six textures, one for each side of the box.
 The box is large enough so that there aren't any possible collisions between the skybox and any objects in a scene. 
 
